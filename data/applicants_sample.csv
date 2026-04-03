@@ -1,0 +1,4 @@
+name,email,skills,github,answer,response_time_minutes
+Rahul,rahul@gmail.com,"python,fastapi,llm",https://github.com/rahul,"I built an AI chatbot using RAG and vector DB.",35
+Aman,aman@gmail.com,"python",https://github.com/empty-profile,"I'd be happy to help with this comprehensive overview.",2
+Sara,sara@gmail.com,"ml,nlp,sql",,"Created candidate scoring system using embeddings.",22

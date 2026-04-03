@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+sentence-transformers
+rapidfuzz
+sqlalchemy
+openpyxl
+playwright
+google-api-python-client
+google-auth
+google-auth-oauthlib
+apscheduler
+python-dotenv
+supabase
